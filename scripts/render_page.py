@@ -1,6 +1,6 @@
 """Render slide pages to PNG so an agent can look at the original figure.
 
-Usage (needs PyMuPDF, installed in Miniconda):
+Usage (needs PyMuPDF, e.g. `pip install pymupdf`; replace python path with your own):
     D:\\Basement\\Miniconda3\\python.exe -X utf8 -W ignore render_page.py 6 52 [53 ...] [--dpi 110]
 
 Prints the path of each PNG, written to %TEMP%\\dip-slides\\PPT-<n>_p<page>.png.
@@ -16,7 +16,8 @@ try:
 except ImportError:
     import fitz
 
-SRC = r'D:\爱学习\课程\大三上\数字图像\资料\课件'
+# 作者本机课件 PDF 目录（需包含 PPT-1 ~ PPT-11 的 PDF）；他人复用时请修改此路径，或设置环境变量 DIP_SLIDES_DIR
+SRC = os.environ.get('DIP_SLIDES_DIR', r'D:\爱学习\课程\大三上\数字图像\资料\课件')
 OUT = os.path.join(tempfile.gettempdir(), 'dip-slides')
 
 

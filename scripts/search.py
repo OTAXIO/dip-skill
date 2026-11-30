@@ -11,7 +11,9 @@ import glob
 import os
 import re
 
-SUBS = r'D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕'
+# 作者本机课堂字幕目录；他人复用时请修改此路径，或设置环境变量 DIP_SUBS_DIR
+# 若本地没有原始字幕，运行时加 `--src slides` 仍可检索内置课件文字
+SUBS = os.environ.get('DIP_SUBS_DIR', r'D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕')
 SLIDES = os.path.join(os.path.dirname(__file__), '..', 'references', 'slides')
 
 ALIASES = {

@@ -68,24 +68,26 @@ description: 数字图像处理（图像处理与分析，SJTU 2026 秋）开卷
 
 ## 资料和工具
 
+> 路径说明：下表中 `D:\...` 为作者本机路径（详见 [README.md](README.md)）。即使没有原始 PDF 和字幕，仅凭仓库内置的 `references/` 即可完成绝大多数答题与查页；如需运行检索/渲染脚本，请按本机实际目录修改路径（或设置对应环境变量）。
+
 | 资料 | 位置 |
 |---|---|
-| 课件 PDF（PPT-1 至 PPT-11） | `D:\爱学习\课程\大三上\数字图像\资料\课件\` |
-| 课堂字幕（38 节，09-14 至 11-25） | `D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕\` |
-| 课件逐页文字 | `references/slides/PPT-n.txt`、`references/slides/slide-index.md` |
-| 课堂字幕逐节要点 | [references/lecture-log.md](references/lecture-log.md) |
-| 字幕—课件逐页对齐表 | [references/lecture-map.md](references/lecture-map.md) |
-| 本地课程笔记 | `D:\爱学习\课程\大三上\数字图像\资料\笔记\` |
+| 课件 PDF（PPT-1 至 PPT-11，本地可选） | `D:\爱学习\课程\大三上\数字图像\资料\课件\`（作者本机路径，他人使用需替换为自己的课件 PDF 目录） |
+| 课堂字幕（38 节，09-14 至 11-25，本地可选） | `D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕\`（作者本机路径，他人使用需替换为自己的字幕目录） |
+| 课件逐页文字（已内置） | `references/slides/PPT-n.txt`、`references/slides/slide-index.md` |
+| 课堂字幕逐节要点（已内置） | [references/lecture-log.md](references/lecture-log.md) |
+| 字幕—课件逐页对齐表（已内置） | [references/lecture-map.md](references/lecture-map.md) |
+| 本地课程笔记（本地可选） | `D:\爱学习\课程\大三上\数字图像\资料\笔记\`（作者本机路径，非必需） |
 | Notion 考前速查页 | https://www.notion.so/42114fa3d6bc81a49d56da93d86d1425 |
 
-检索字幕和课件文字（标准库即可，多个关键词取并集，常见语音识别错字会自动扩展）：
+检索字幕和课件文字（标准库即可，多个关键词取并集，常见语音识别错字会自动扩展；无本地字幕时可加 `--src slides` 只搜内置课件文字）：
 
 ```
 python -X utf8 <skill目录>/scripts/search.py 硬币 腐蚀 --date 10-21
 python -X utf8 <skill目录>/scripts/search.py top-hat --src slides
 ```
 
-渲染课件页（需要 PyMuPDF，用 Miniconda 的 Python）：
+渲染课件页（需要 PyMuPDF，即 `pip install pymupdf`；下方 `D:\Basement\Miniconda3\python.exe` 为作者本机 Python 路径，他人请改为自己装有 PyMuPDF 的 `python`）：
 
 ```
 D:\Basement\Miniconda3\python.exe -X utf8 -W ignore <skill目录>/scripts/render_page.py 6 52
