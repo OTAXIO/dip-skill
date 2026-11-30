@@ -1,0 +1,181 @@
+=== PPT-5 p1 (images=1) ===
+边缘检测专题报告
+
+=== PPT-5 p2 (images=3) ===
+检测一阶导数的局部极大
+检测二阶导数的零交叉
+边缘是附加到单个像素的属性，根据像素邻域计算得出。
+它是一个向量变量（梯度大小，边缘方向）
+
+通过查看像素与其邻域之间的关系，可以找到图像中的边缘信息。
+
+如果像素的灰度值与其周围的灰度值相似，则该点可能没有边缘。
+
+如果像素的邻居的灰度级相差很大，则可能会出现一个边缘点。
+
+=== PPT-5 p3 (images=5) ===
+边缘不连续
+
+=== PPT-5 p4 (images=5) ===
+如何选择梯度阈值T？
+
+=== PPT-5 p5 (images=3) ===
+边缘的细化(thin)与连结：轮廓线
+
+=== PPT-5 p6 (images=5) ===
+微分，高通滤波，放
+大噪声影响，对细节
+敏感。可以用低通滤
+波子，如高斯，首先
+平滑图像，然后计算
+微分
+平滑时，存在噪声与
+细节抑制-边缘定位偏
+移的平衡问题：强滤
+波抑制噪声但导致差
+的边缘定位
+
+=== PPT-5 p7 (images=4) ===
+•利用其零交叉性质进行边缘定位。
+•确定一个像素在一条边缘暗的一边还是亮的一边
+细节的响应
+任何灰度变
+化导致零交
+叉
+
+=== PPT-5 p8 (images=2) ===
+之前的边缘检测方法基于检测模板滤波子，没有或很少考虑图像特征、噪声、尺度等信息
+两类高级边缘检测技术：
+Marr-Hildreth【1980】、Canny【1986】
+主要思路：
+Marr 及Hildreth强调：
+•
+灰度变化是与图像尺度相关的
+•
+灰度突变导致二阶导数零交叉的出现
+适应于这些要求，边缘检测应满足：
+•
+包含尺度信息，计算任何尺度下边缘
+•
+计算一阶或二阶微分
+
+=== PPT-5 p9 (images=5) ===
+高斯拉普拉斯算子：LoG
+-减少噪声、细节的干扰，首先用高斯低通滤波子平滑图像：
+确定平滑程度，滤波
+模板尺寸随着其值的
+不同而变化
+20 x 20
+
+=== PPT-5 p10 (images=4) ===
+高斯拉普拉斯算子：LoG
+-LOG，高斯平滑后，计算Laplacian：
+[6] D.Marr and E.Hildrith, “Theory of Edge Detection”, Proc. Roy. Soc. London, B207, 
+pp.187-217, 1980.
+
+=== PPT-5 p11 (images=4) ===
+系数的总和为零
+图像：白
+色是正值
+区,黑色
+是负值区
+域,灰色
+是零值区
+域
+
+=== PPT-5 p12 (images=3) ===
+
+
+=== PPT-5 p13 (images=2) ===
+
+
+=== PPT-5 p14 (images=3) ===
+
+
+=== PPT-5 p15 (images=2) ===
+[8]R.M.Haralick, “Digital Step Edges from Zero Crossing Of Second Directional Derivatives”,  
+IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol.6, No.1, pp.58-68, Sep. 
+1984
+
+=== PPT-5 p16 (images=3) ===
+J.Canny, “A Computational Approach to Edge Detection”, IEEE Transactions on 
+Pattern Analysis and Machine Intelligence, Vol.8, No.6, pp.679-698, Sep. 1986
+Canny edge detector
+
+=== PPT-5 p17 (images=2) ===
+
+
+=== PPT-5 p18 (images=2) ===
+
+
+=== PPT-5 p19 (images=2) ===
+
+
+=== PPT-5 p20 (images=3) ===
+
+
+=== PPT-5 p21 (images=3) ===
+
+
+=== PPT-5 p22 (images=2) ===
+
+
+=== PPT-5 p23 (images=2) ===
+
+
+=== PPT-5 p24 (images=2) ===
+
+
+=== PPT-5 p25 (images=2) ===
+
+
+=== PPT-5 p26 (images=2) ===
+
+
+=== PPT-5 p27 (images=2) ===
+
+
+=== PPT-5 p28 (images=2) ===
+
+
+=== PPT-5 p29 (images=3) ===
+
+
+=== PPT-5 p30 (images=2) ===
+
+
+=== PPT-5 p31 (images=2) ===
+
+
+=== PPT-5 p32 (images=2) ===
+
+
+=== PPT-5 p33 (images=2) ===
+
+
+=== PPT-5 p34 (images=5) ===
+
+
+=== PPT-5 p35 (images=2) ===
+
+
+=== PPT-5 p36 (images=2) ===
+
+
+=== PPT-5 p37 (images=2) ===
+
+
+=== PPT-5 p38 (images=2) ===
+
+
+=== PPT-5 p39 (images=1) ===
+
+
+=== PPT-5 p40 (images=1) ===
+
+
+=== PPT-5 p41 (images=1) ===
+
+
+=== PPT-5 p42 (images=1) ===
+

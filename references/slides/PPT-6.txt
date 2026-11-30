@@ -1,0 +1,623 @@
+=== PPT-6 p1 (images=1) ===
+识别
+与
+解释
+结果
+知识库
+表示与描述
+预处理
+分割
+低级处理
+高级处理
+中级处理
+图像获取
+问题
+图像分割与测量是图像识别和图像理解的基本前提步骤。图
+像分割质量的好坏直接影响后续图像处理的效果。
+图像分割的意义
+
+=== PPT-6 p2 (images=3) ===
+CSE 803 Fall 2008 Stockman
+
+=== PPT-6 p3 (images=1) ===
+图像分割的基本策略
+•
+从简到难，逐级分割。
+•
+控制背景环境，降低分割难度。
+•
+把焦点放在增强感兴趣对象、缩小不相干图像成分的干扰上。
+图像分割的基本策略，就是利用灰度值的两个基本特性：
+1) 不连续性——区域之间
+2) 相似性——区域内部
+1) 根据图像像素灰度值的不连续性
+(1) 先找到点、线（宽度为1）、边（不定宽度）(2) 再确定区域
+•
+基于不连续性的分隔方法：
+–
+边界分割法
+–
+边缘连接分割法
+基于区域生成的方法：将像素分成不同的区域，根据相应的区域特性在图
+像中找出与其相似的部分并进行处理。常用的方法有
+区域生长分割方法
+分裂-合并分割方法
+
+=== PPT-6 p4 (images=3) ===
+图像分割方法分类
+图像分割方法大致可以分为：
+基于边缘检测的方法
+基于区域生成的方法
+边缘检测的方法：为找出图像的边缘信息，首先检出局部特性的不连续性，
+再将它们连成边界，然后用这些边界把图像分成不同的区域，从而分割出
+各个区域。
+常用边缘检测方法：
+基于边缘检测的图像分割
+基于阈值选取的图像分割
+
+=== PPT-6 p5 (images=1) ===
+2) 根据图像像素灰度值的相似性
+– 通过事先确定的原则选择阈值，找到灰度值相似的区域
+– 区域的外轮廓就是对象的边
+•
+基于相似性的分隔方法：
+– 阈值分割法（门限处理）
+– 面向区域的分割
+（区域生长、区域分离和聚合分类等）
+
+=== PPT-6 p6 (images=1) ===
+线的检测
+•
+通过比较典型模板的计算值，确定一个点是否在某个方向的线上。
+-1
+-1
+-1
+2
+2
+2
+-1
+-1
+-1
+水平模板
+-1
+-1
+2
+-1
+2
+-1
+2
+-1
+-1
+45度模板
+-1
+2
+-1
+-1
+2
+-1
+-1
+2
+-1
+垂直模板
+2
+-1
+-1
+-1
+2
+-1
+-1
+-1
+2
+135度模板
+1
+1
+1
+5
+5
+5
+1
+1
+1
+1
+1
+1
+5
+5
+5
+1
+1
+1
+1
+1
+1
+5
+5
+5
+1
+1
+1
+图像
+用4种模板分别计算
+R水平= -6 + 30 = 24
+R45度= -14 + 14 = 0
+R垂直= -14 + 14 = 0
+R135度= -14 + 14 = 0
+
+=== PPT-6 p7 (images=2) ===
+•
+线的检测——算法描述
+– 依次计算4个方向的典型检测模板，得到Ri i=1,2,3,4
+– 如|Ri| > |Rj| 对于所有的j = i，那么这个点被称为在方向上更接近模板i 所
+代表的线。
+•
+设计任意方向的检测模板
+– 可能大于3*3
+– 模板系数和为0
+– 感兴趣方向的系数大
+
+=== PPT-6 p8 (images=1) ===
+边缘连接和边界检测
+边缘连接法
+– 局部处理法: 
+• 时机：对做过边界检测的的图像进行
+• 目的：连接间断的边
+– Hough变换
+边缘连接的意义
+由于噪音的原因，边界的特征很少能够被完整地描述，在亮度不一致的地方会
+中断。因此典型的边检测算法后面总要跟随着连接过程和其它边界检测过程，
+用来归整边像素，成为有意义的边。
+边界的定义：两个具有相对不同灰度值特性的区域的边界线
+– 适用于：假定问题中的区域是非常类似的，两个区域之间的过渡，仅仅
+根据灰度的不连续性便可确定。
+
+=== PPT-6 p9 (images=1) ===
+•
+对做过边检测的图象的每个点(x,y)的特性进行分析；
+•
+分析在一个小的邻域（3×3 或5×5）中进行；
+•
+所有相似的点被连接，形成一个享有共同特性象素的边界；
+•
+用比较梯度算子的响应强度和梯度方向确定两个点是否同属一条边。
+(x’,y’)
+(x,y)
+1）通过比较梯度，确定两个点的连接性. 对于点(x’,y’)，判断其是否与邻域内的点(x,y)
+相似，当：|f (x,y) – f (x’,y’)| T. 其中T是一个非负的阈值。
+2）比较梯度向量的方向角:对于点(x’,y’)，判断其是否与邻域内的点(x,y)的方向角相似，
+当：|(x,y) – (x’,y’)| < A. 其中A是一个角度阈值。
+
+=== PPT-6 p10 (images=2) ===
+•
+当梯度值和方向角都是相似的，则可以确定点(x’,y’) 与边点界
+(x,y)是连接的。
+点(x’,y’)
+点(x,y)
+1）设定A、T的阈值大小，确定邻域的大小。
+2）对图像上每一个像素的邻域点进行分析，判断是否需
+要连接。
+3）记录像素连接的情况，另开一个空间，给不同的边以
+不同的标记。
+4）最后，删除孤立线段，连接断开的线段。
+
+=== PPT-6 p11 (images=4) ===
+霍夫（Hough）变换
+Hough变换问题的提出
+– 在找出边界点集之后，需要连接，形成完整的边界图形描述
+•
+对于边界上的n个点的点集，找出共线的点集和直线方程。
+•
+对于任意两点的直线方程：y = ax + b，构造一个参数a，b的平面，从而有如下结论：
+xy平面上的任意一条直线y = ax + b ，对应在参数ab平面上都有一个点
+过xy平面一个点(x,y)的所有直线，构成参数ab平面上的一条直线。
+
+=== PPT-6 p12 (images=2) ===
+•
+如果点(x1,y1)与点(x2,y2)共线，那么这两点在参数ab平面上的直线将有一个交点
+•
+在参数ab平面上相交直线最多的点，对应的xy平面上的直线就是我们要求的解。
+a
+b
+y
+x
+(x1,y1)
+(x2,y2)
+a’
+b’
+
+=== PPT-6 p13 (images=2) ===
+•
+由于垂直直线a,为无穷大，我们改用极坐标形式：xcos + ysin= 
+•
+参数平面为，，对应不是直线而是正弦曲线。
+•
+使用交点累加器，或交点统计直方图，找出相交线段最多的参数空间的点。
+•
+然后找出该点对应的xy平面的直线线段。
+( )
+( )
+1
+1
+1
+sin
+1
+cos
+sin
+2
+2
+2
++
+−
+=
++
+−
+=
++
+=
+=
++
+
++
+=
+a
+b
+a
+a
+a
+where
+y
+x
+b
+ax
+y
+y
+x
+i
+i
+
+
+
+
+
+
+
+
+cos
+     
+     
+space
+ 
+parameter 
+  
+-
+     
+          
+space
+ 
+-
+
+=== PPT-6 p14 (images=2) ===
+
+
+=== PPT-6 p15 (images=2) ===
+面向区域的分割
+•
+区域的分割
+– 基本概念
+– 像素集合的区域增长
+– 区域分裂与合并
+Ideally, partition an image into 
+regions corresponding to real 
+world objects.
+区域增长：将像素或子区域分组为更大的区域。
+步骤1：从一组“种子”点开始，并从这
+些生长区域开始，通过将具有与种子相似
+属性的那些相邻像素附加到每个种子上。
+第2步：区域分割与合并
+优势：具有良好的连接性
+坏处：
+•
+初始种子点：不同的初始种子点
+集导致不同的分割结果
+•
+耗时的问题
+
+=== PPT-6 p16 (images=2) ===
+区域增长
+• 算法实现：
+1）根据图像的不同应用选择一个或一组种子，它或者是最亮或最暗的点，或者
+是位于点簇中心的点。
+2）选择一个描述符（条件）。
+3）从该种子开始向外扩张，首先把种子像素加入结果集合，然后不断将与集合
+中各个像素连通、且满足描述符的像素加入集合。
+4）上一过程进行到不再有满足条件的新结点加入集合为止。
+关键：相似性度量
+
+=== PPT-6 p17 (images=2) ===
+•
+判断准则像素与种子像素灰度差的绝对值小于阈值T
+（a）给出像素值为‘1’和‘5’的种子
+（b）T=3，恰好分成两个区域
+（c）T=1，有些像素无法判断
+（d）T=6，整个图被分成一个区域
+
+=== PPT-6 p18 (images=1) ===
+•
+问题
+– 选择或确定一组能正确代表所需区域的种子像素
+•具体问题具体分析
+先验知识（如：军用红外图像中检测目标时，选最亮的像素作为种子）
+无先验知识（可根据直方图选取灰度中像素个数多的像素作为种子）
+– 确定在生长过程中能将相邻像素合并的准则
+•具体问题相关（目标和背景的像素分布特点）
+•图像数据种类（单色、灰度还是彩色）
+•像素间的连通性和邻近性
+– 制定让生长过程停止的条件或规则
+•一般是没有满足生长的像素
+•应考虑图像的局部性质（灰度、纹理和彩色）
+•目标的全局性质（尺寸、形状等）
+
+=== PPT-6 p19 (images=2) ===
+•
+生长准则和过程
+– 区域生长的关键是选择合适的生长或相似准则
+1）基于区域灰度差
+• 基本方法：种子像素的灰度值与邻域像素的差
+• 改进：先合并具有相同灰度的像素，然后求出所有邻接区域间的平均灰度
+差，并合并最小灰度差的邻接区域，重复上述步骤直到没有区域合并。
+
+=== PPT-6 p20 (images=2) ===
+2）基于区域灰度分布统计性质
+基本方法：以灰度分布相似性作为生长准则来决定区域的合并步骤：
+（1）把图像分成互不重叠的小区域
+（2）比较邻接区域的累积灰度直方图，根据灰度分布的相似性进行区域合并
+（3）重复（2），直到满足终止条件
+
+=== PPT-6 p21 (images=1) ===
+The predicate 
+P: |m(R1) – m(R2)| < k*min{std(R1), std(R2)},
+is used to decide if the merging of the two regions R1, R2
+is allowed, i.e., if 
+|m(R1) – m(R2)| < k*min{std(R1), std(R2)},
+two regions R1, R2 are merged.
+
+
+=
+R
+c
+r
+c
+r
+I
+n
+R
+m
+)
+,
+(
+)
+,
+(
+1
+)
+(
+The arithmetic mean m and standard deviation std of a 
+region R having n =|R| pixels:
+
+
+−
+−
+=
+R
+c
+r
+R
+m
+c
+r
+I
+n
+R
+std
+)
+,
+(
+2
+))
+(
+)
+,
+(
+(
+1
+1
+)
+(
+
+=== PPT-6 p22 (images=1) ===
+区域分离与合并
+算法实现：
+1）对图像中灰度级不同的区域，均分为四个子区域；
+2）如果相邻的子区域所有像素的灰度级相同，则将其合并；
+3）反复进行上两步操作，直至不再有新的分裂与合并为止。
+•
+目标：将区域R划分为若干个子区域R1,R2,…,Rn，这些子区域满足5个条件：
+1)完备性：
+2)连通性：每个Ri都是一个连通区域
+3)独立性：对于任意i≠j，Ri∩Rj= Ф
+4)单一性：每个区域内的灰度级相等，
+P（Ri）= TRUE，i = 1,2,…,n
+5)互斥性：任两个区域的灰度级不等，
+P（Ri∪Rj）= FALSE，i≠j
+
+=== PPT-6 p23 (images=3) ===
+分离
+•
+与区域增长相反的方法是区域分裂。
+•
+这是一种自上而下的方法，首先假设整个图像是均匀的
+•
+如果不正确，则将图像分为四个子图像
+•
+递归地重复此拆分过程，直到我们将图像拆分为均匀区域为止
+如果原始图像是正方形N x N，其尺寸是2的幂（N = 2n）：
+产生的除分割算法以外的所有区域都是尺寸为M x M的正方形，其中M也是2
+的幂。
+由于该过程是递归的，因此它会产生一个图像表示，该图像表示可以由一棵
+树描述，该树的节点各有四个儿子
+这样的树称为四叉树。
+
+=== PPT-6 p24 (images=3) ===
+•
+分离技术的缺点是，它们创建的区域可能相邻且同质，但无法合并。
+•
+分离合并方法是一种迭代算法，包括在每次迭代时进行拆分和合并：
+如果区域R不均匀（P(R)= False），则分为四个子区域
+如果两个相邻区域Ri，Rj是齐次的（P(Ri U Rj）= TRUE），则将它们合并
+当无法进一步拆分或合并时，算法将停止
+分离合并
+
+=== PPT-6 p25 (images=4) ===
+区域生长
+分离合并
+
+=== PPT-6 p26 (images=1) ===
+图像分割的目的是针对特定应用将图像划分为有意义的区域
+分割基于从图像获取的测量值，可能是灰度，颜色，纹理，深度或运动
+在成功分割图像之后，可以使用边缘检测和/或边界跟随技术来提取对象的轮廓。
+可以描述物体的形状。
+根据形状，纹理和颜色，可以识别对象。
+图像分割技术被广泛用于相似度搜索中
+Domain spaces
+
+spatial domain (row-column (rc) space)
+
+histogram spaces 
+
+color space
+
+texture space
+
+other complex feature space
+
+=== PPT-6 p27 (images=2) ===
+
+
+=== PPT-6 p28 (images=3) ===
+Example 1
+Segmentation based on greyscale
+Very simple ‘model’ of greyscale leads to inaccuracies 
+in object labelling
+
+=== PPT-6 p29 (images=2) ===
+Example 2
+Segmentation based on texture
+Enables object surfaces with varying patterns of grey to be 
+segmented
+
+=== PPT-6 p30 (images=6) ===
+Hard Problem: Textures
+Similarity measure makes the difference
+
+=== PPT-6 p31 (images=4) ===
+Example 3 
+Segmentation based on motion
+The main difficulty of motion segmentation is that an 
+intermediate step is required to (either implicitly or 
+explicitly) estimate an optical flow field
+The segmentation must be based on this estimate and 
+not, in general, the true flow
+
+=== PPT-6 p32 (images=4) ===
+Example 4
+Segmentation based on depth
+This example shows a range image, obtained with a 
+laser range finder
+A  segmentation based on the range (the object 
+distance from the sensor) is useful in guiding mobile 
+robots
+
+=== PPT-6 p33 (images=4) ===
+K-means clustering using intensity alone and color alone
+Image
+Clusters on intensity
+Clusters on color
+
+=== PPT-6 p34 (images=3) ===
+
+
+=== PPT-6 p35 (images=2) ===
+
+
+=== PPT-6 p36 (images=2) ===
+
+
+=== PPT-6 p37 (images=2) ===
+
+
+=== PPT-6 p38 (images=2) ===
+
+
+=== PPT-6 p39 (images=2) ===
+
+
+=== PPT-6 p40 (images=2) ===
+
+
+=== PPT-6 p41 (images=4) ===
+L1
+L2
+
+=== PPT-6 p42 (images=4) ===
+
+
+=== PPT-6 p43 (images=3) ===
+
+
+=== PPT-6 p44 (images=3) ===
+•Edge detection by gradient operators
+•Linking by dynamic programming, voting, relaxation, …
+-
+Natural for encoding curvilinear grouping
+-
+Hard decisions often made prematurely
+
+=== PPT-6 p45 (images=5) ===
+
+
+=== PPT-6 p46 (images=3) ===
+Stressing the invisible groupings:
+Groupings by Invisible Completions
+
+=== PPT-6 p47 (images=1) ===
+47
+Clustering and Classification
+• Once our data is in spectral space:
+– Clustering
+– Classification
+
+=== PPT-6 p48 (images=5) ===
+
+
+=== PPT-6 p49 (images=5) ===
+
+
+=== PPT-6 p50 (images=7) ===
+自动数米粒
+
+=== PPT-6 p51 (images=5) ===
+
+
+=== PPT-6 p52 (images=2) ===
+
+
+=== PPT-6 p53 (images=6) ===
+
+
+=== PPT-6 p54 (images=5) ===
+
+
+=== PPT-6 p55 (images=1) ===
+
+
+=== PPT-6 p56 (images=1) ===
+

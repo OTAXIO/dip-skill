@@ -1,0 +1,2137 @@
+=== PPT-9 p1 (images=1) ===
+图像中应用彩色主要是因为：
+（1）简化区分目标；
+（2）人眼可以辨别几千种颜色色调和亮度，而对灰度辨
+别仅几十种，进行人工图像分析。
+彩色图像处理可分为2个主要领域：全彩色、伪彩色。
+原则上讲，前面各章的灰度处理方法均可直接用于彩色
+处理。
+Color Image Processing
+
+=== PPT-9 p2 (images=2) ===
+
+
+=== PPT-9 p3 (images=3) ===
+
+白光
+在17世纪，牛顿就已发现：
+白光可被分解成一系列从紫到红的连续光谱，从而证明
+白光是由不同颜色（而且这些颜色并不能再进一步被
+分解）的光线相混合而组成的。
+白光通过棱镜时看到的彩色谱
+什么是颜色
+
+=== PPT-9 p4 (images=1) ===
+什么是颜色
+• This is a spreadsheet of the different wavelengths of color
+Red
+780-622
+384-482
+Orange
+622-597
+482-503
+Yellow
+597-577
+503-520
+577-492
+520-610
+492-455
+610-659
+455-390
+659-769
+Green
+577-492
+520-510
+Blue
+492-455
+610-659
+Violet
+455-390
+659-769
+Color
+Wavelength Frequency
+
+=== PPT-9 p5 (images=3) ===
+什么是颜色
+• Color can alter the 
+appearance of form 
+and space.
+• Color can affect our 
+performance abilities 
+and change our 
+moods.
+
+=== PPT-9 p6 (images=1) ===
+什么是颜色
+Physical World
+Visual System
+Mental Models
+Lights, surfaces, 
+objects
+Eye, optic nerve, 
+visual cortex
+皮层
+Red, green, brown
+Bright, light, dark, 
+vivid, colorful, dull
+Warm, cool, bold, 
+blah, attractive, ugly, 
+pleasant, jarring
+dull:  不鲜明的：不明亮的，不生动的。指颜色：
+
+=== PPT-9 p7 (images=2) ===
+什么是颜色
+
+=== PPT-9 p8 (images=2) ===
+什么是颜色
+
+=== PPT-9 p9 (images=2) ===
+什么是颜色
+Retina：视网膜
+rod:    视网膜里的
+一种对昏暗的光线可
+作出反应的杆状细胞
+Cone-视锥细胞：
+一种在视网膜上感
+受光线和色彩的感
+光细胞。这些感光
+细胞主要集中于视
+网膜的中央凹进处，
+使得这一部分对光
+线最敏感
+Monochrome: 单色的
+
+=== PPT-9 p10 (images=2) ===
+什么是颜色
+Retina：视网膜
+rod:    视网膜里的
+一种对昏暗的光线可
+作出反应的杆状细胞
+Cone-视锥细胞：
+一种在视网膜上感
+受光线和色彩的感
+光细胞。这些感光
+细胞主要集中于视
+网膜的中央凹进处，
+使得这一部分对光
+线最敏感
+Monochrome: 单色的
+
+=== PPT-9 p11 (images=2) ===
+
+
+=== PPT-9 p12 (images=2) ===
+
+
+=== PPT-9 p13 (images=2) ===
+• 人眼的锥状细胞负责彩色传感的，人眼的6~7百万个锥
+状细胞分三类：红65%，绿33%，蓝2%。
+• 彩色可见光：波长400~700nm，依次为紫色、蓝色、
+青色、绿色、黄色、橙色和红色。
+
+=== PPT-9 p14 (images=2) ===
+由于人眼的这
+些吸收特性，被看
+到的彩色是所谓的
+原色红（R）、绿
+(G)和蓝（B）的各
+种组合。
+
+=== PPT-9 p15 (images=1) ===
+可见光
+可见光是由电磁波谱中相对较窄的波段组成，如果一个物
+体比较均衡地反射各种光谱，则人看到的物体是白的；
+而如果一个物体对某些可见光谱反射的较多，则人看到的
+物体就呈现相对应的颜色。
+例如，绿色物体反射具有500~570nm（纳米）范围的光，
+吸收其他波长光的多数能量。
+可以用3个基本量来描述光源的质量：
+radiance（辐射度辐射通量）：W总能量
+luminace（光通量）：可见光
+brightness（亮度）：主观描述
+
+=== PPT-9 p16 (images=2) ===
+The Color Wheel
+• A color circle, based on red, 
+yellow and blue, is 
+traditional in the field of art 
+and is a way of arranging 
+colors to show a variety of 
+relationships between 
+colors
+• Sir Isaac Newton 
+developed the first circular 
+diagram of colors in 1666
+• Since then scientists and 
+artists have studied and 
+designed numerous 
+variations of this concept
+
+=== PPT-9 p17 (images=3) ===
+The Color Wheel
+• There are 12 
+hues in the 
+spectrum of 
+color.
+• They are divided 
+into three 
+categories…
+
+=== PPT-9 p18 (images=2) ===
+The Color Wheel
+Red-violet
+Violet
+Blue-violet
+Blue
+Blue-green
+Green
+Yellow-green
+Yellow
+Yellow-orange
+Orange
+Red-orange
+Red
+
+=== PPT-9 p19 (images=8) ===
+Three Properties of Color
+• Hue (色调) is the basic name of a color or 
+the pure form of color – there are six basic 
+hues: red, yellow, blue, green, orange, and 
+violet
+• Intensity(饱和度) or saturation refers to 
+the relative brightness or dullness of the 
+color – a color is at full intensity only when 
+pure and unmixed
+• Value (明度)is the lightness or darkness of 
+a hue
+
+=== PPT-9 p20 (images=3) ===
+颜色的性质
+
+=== PPT-9 p21 (images=2) ===
+颜色的性质
+
+=== PPT-9 p22 (images=1) ===
+所有颜色都是对某段波长有选择地反射而对其
+他波长吸收的结果。
+颜色的性质由明度、色调、饱和度来描述。
+（1）明度：是人眼对光源或物体明亮程度的感觉。
+物体反射率越高，明度就越高。
+（2）色调：是色彩彼此相互区分的特性。
+（3）饱和度：是色彩纯洁的程度，即光谱中波
+长段是否窄，频率是否单一的表示。
+颜色的性质
+
+=== PPT-9 p23 (images=2) ===
+
+
+=== PPT-9 p24 (images=2) ===
+
+
+=== PPT-9 p25 (images=2) ===
+
+
+=== PPT-9 p26 (images=2) ===
+The Color Wheel (Cube) shows various saturations of colors
+Green
+Yellow
+Red
+Blue
+Cyan
+Magenta
+
+=== PPT-9 p27 (images=1) ===
+（1）颜色立体：中间垂直轴代表明度；中间
+水平面的圆周代表色调；圆周上的半径大小代
+表饱和度。
+（2）孟赛尔颜色立体：中轴代表无色彩的明
+度等级；在颜色立体的水平剖面上是色调；颜
+色历代中央轴的水平距离代表饱和度的变化。
+颜色立体
+
+=== PPT-9 p28 (images=2) ===
+
+
+=== PPT-9 p29 (images=5) ===
+Primary Colors
+• Red, yellow, and blue
+• In traditional color 
+theory, these are the 
+three pigment colors 
+that can not be mixed 
+or formed by any 
+combination of other 
+colors 
+• All other colors are 
+derived from these 
+three hues
+Red-violet
+Violet
+Blue-violet
+Blue
+Blue-green
+Green
+Yellow-green
+Yellow
+Yellow-orange
+Orange
+Red-orange
+Red
+
+=== PPT-9 p30 (images=8) ===
+Secondary Colors
+• These are the three 
+colors formed by 
+mixing two primary 
+colors together - green, 
+orange, and violet
+• Blue + yellow = green
+• Red + yellow = orange
+• Red + blue = violet
+紫罗兰色
+Red-violet
+Violet
+Blue-violet
+Blue
+Blue-green
+Green
+Yellow-green
+Yellow
+Yellow-orange
+Orange
+Red-orange
+Red
+
+=== PPT-9 p31 (images=14) ===
+Tertiary Colors
+• These are the six 
+colors formed by 
+mixing a primary 
+color with a  
+secondary color -
+yellow-orange, red-
+orange, red-violet, 
+blue-violet, blue-
+green, and yellow-
+green
+Red-violet
+Violet
+Blue-violet
+Blue
+Blue-green
+Green
+Yellow-green
+Yellow
+Yellow-orange
+Orange
+Red-orange
+Red
+
+=== PPT-9 p32 (images=5) ===
+其他颜色
+• The question:
+Now that we have 12 colors...where do the 
+rest of the colors come from? 
+The answer:
+Variations in tint, shade, and tone
+Shade --- hue mixed with black
+Tint --- hue mixed with white
+Tone --- hue + gray or hue + complementary color
+
+=== PPT-9 p33 (images=2) ===
+其他颜色的生成
+
+=== PPT-9 p34 (images=2) ===
+颜色表
+
+=== PPT-9 p35 (images=2) ===
+Color Context
+• How color behaves in relation to other colors and shapes is 
+a complex area of color theory
+• Compare the contrast effects of different color backgrounds 
+for the same red square
+• Red appears more brilliant against a black background and 
+somewhat duller against the white background
+• In contrast with orange, the red appears lifeless; in contrast 
+with blue-green, it exhibits brilliance
+• Notice that the red square appears larger on black than on 
+other background colors
+
+=== PPT-9 p36 (images=2) ===
+• Different readings of the same color
+
+=== PPT-9 p37 (images=2) ===
+Color Contrast
+
+=== PPT-9 p38 (images=2) ===
+Color Contrast
+
+=== PPT-9 p39 (images=2) ===
+Color Contrast
+
+=== PPT-9 p40 (images=2) ===
+Color Contrast
+
+=== PPT-9 p41 (images=2) ===
+Colorblindness test
+
+=== PPT-9 p42 (images=1) ===
+亮度对比和颜色对比
+（1）亮度对比：对象相对于背景的的明亮程度。
+改变对比度，可以提高图象的视觉效果。
+（2）颜色对比：在视场中，相邻区域的不同颜
+色的相互影响叫做颜色对比。两种颜色相互影
+响的结果，使每种颜色会向其影响色的补色变
+化。在两种颜色的边界，对比现象更为明显。
+因此，颜色的对比会产生不同的视觉效果。
+颜色视觉
+
+=== PPT-9 p43 (images=2) ===
+亮度对比和颜色对比
+颜色视觉
+
+=== PPT-9 p44 (images=2) ===
+亮度对比和颜色对比
+颜色视觉
+
+=== PPT-9 p45 (images=2) ===
+Affects Lightness Scale
+
+=== PPT-9 p46 (images=5) ===
+饱和的
+Effect of Spatial Frequency
+• Smaller = less saturated
+• The paint chip problem
+• Color image perception
+• S-CIELAB
+Redrawn from Foundations of Vision, fig 6
+© Brian Wandell, Stanford University
+
+=== PPT-9 p47 (images=4) ===
+Simultaneous Contrast
+“After image” of background
+adds to the color
+Reality is more complex
+
+=== PPT-9 p48 (images=2) ===
+Are the red dots same color? Size?
+
+=== PPT-9 p49 (images=2) ===
+Are these the same color?
+
+=== PPT-9 p50 (images=2) ===
+Are these the same color?
+
+=== PPT-9 p51 (images=2) ===
+Focus your eyes at the black dot in the middle and move 
+your head backwards and forwards.
+
+=== PPT-9 p52 (images=2) ===
+CIE
+洋红
+
+=== PPT-9 p53 (images=2) ===
+Color Characteristics
+Chromaticity-色度：色彩的角度，包括其显著的波长和纯度的因素
+粉红色
+淡紫色：一种从浅白到亮紫再到非常亮或白的紫罗兰色
+
+=== PPT-9 p54 (images=2) ===
+Color Characteristics
+Chromaticity-色度：色彩的角度，包括其显著的波长和纯度的因素
+三色的
+
+=== PPT-9 p55 (images=2) ===
+CIE
+Chromaticity-色度：色彩的角度，包括其显著的波长和纯度的因素
+
+=== PPT-9 p56 (images=2) ===
+CIE XYZ Color Space
+• Created in 1931 by team of experts
+• In principle, want three parameters to match the RGB 
+cone receptors in the human eye
+• Based on direct 
+measurements of human
+eye: X, Y and Z are 
+tristimulus values roughly 
+corresponding to red 
+green and blue
+• Covers whole human 
+visible spectrum
+• Device independent
+三色的
+
+=== PPT-9 p57 (images=2) ===
+CIE xyY diagram
+• Divide colour into 
+brightness and 
+chromaticity
+• x & y specify chromaticity
+• Y approximates 
+brightness
+• x = X/(X + Y + Z)
+• y = Y/(X + Y + Z)
+• Coloured region is the 
+gamut (range of visible 
+light) of human vision
+Chromaticity：色度：色彩的角度，包括其显著的
+波长和纯度的因素
+范围
+
+=== PPT-9 p58 (images=2) ===
+CIE xyY diagram
+Chromaticity：色度：色彩的角度，包括其显著的
+波长和纯度的因素
+轨迹
+单频的
+• Curve is spectral locus 
+with monochromatic light 
+with wavelength marks
+• All colours mixed from 
+any colours a & b, lie on 
+the line ab (not linear)
+• All colours mixed from 
+three colours a, b & c lie 
+within the triangle abc
+• Note: RGB colour space 
+is a triangle within CIE
+a
+b
+c
+
+=== PPT-9 p59 (images=3) ===
+CIE Chromaticity 
+Coordinates
+Courtesy of PhotoResearch, Inc.
+Project X,Y,Z on a 
+plane to separate 
+colorfulness from 
+brightness
+x = X/(X+Y+Z)
+y = Y/(X+Y+Z)
+z = Z/(X+Y+Z)
+1 = x+y+z
+XYZ = xyY
+
+=== PPT-9 p60 (images=2) ===
+Chromaticity-色度：
+色彩的角度，
+包括其显著的
+波长和纯度的
+因素
+
+=== PPT-9 p61 (images=2) ===
+Chromaticity-色度：
+色彩的角度，
+包括其显著的
+波长和纯度的
+因素
+
+=== PPT-9 p62 (images=2) ===
+What your eye can see versus what an example scanner or monitor or 
+printer can reproduce (different hardware has different limitations)
+
+=== PPT-9 p63 (images=4) ===
+CIE Lab
+• Note that within the CIE xyY space, 
+distance in the diagram does not 
+correspond to the degree of colour 
+difference
+• CIEL*a*b* - most complete colour 
+model
+• L – Luminance or brightness
+• -a is green, +a is magenta 红紫色, 洋红
+• -b is blue, +b is yellow
+• CIELAB attempts to linearize colour 
+space
+L
+亮度
+
+=== PPT-9 p64 (images=7) ===
+CIE XYZ -> L*a*b*
+• Conversion:
+• where
+for
+otherwise
+Xn, Yn and Zn are the CIE XYZ tristimulus values of the 
+reference white point.
+
+=== PPT-9 p65 (images=2) ===
+
+
+=== PPT-9 p66 (images=2) ===
+
+
+=== PPT-9 p67 (images=2) ===
+
+
+=== PPT-9 p68 (images=2) ===
+CIE（国际照明委员会）规
+定了如下三种波为主原色：蓝：
+435.8nm，绿：546.1nm，红：
+700nm。
+红色，只是一个带，而不是单
+一一个波长，绿蓝也是一样。
+原色相加→二次色
+红+蓝= R+B=深红
+绿+蓝= G+B=青色
+红+绿= R+G=黄
+R+G+B可得白色，或一个二次
+色与其补色→白光。
+
+=== PPT-9 p69 (images=3) ===
+光及颜料的原色和二次色
+自然界中的可见颜色都可以用
+三种原色按一定比例混合得到；
+反之，任意一种颜色都可以分
+解为三种原色。
+作为原色的三种颜色应该相互
+独立，即其中任何一种都不能
+用其他两种混合得到。
+在颜料或着色剂中，原色
+的定义是：深红、青、黄。
+而二次色是R、G、B。
+相关的介绍论文
+
+=== PPT-9 p70 (images=1) ===
+通常区分颜色的特征
+是亮度，色调和饱和度。
+• 亮度：明亮程度。
+• 色调：光波混合中，与
+主波长相关的属性，指观
+察的主要颜色。
+• 饱和度：纯色+白色多少
+色调+饱和度→色度，
+即颜色用色度和亮度来表
+征。
+1
+X
+x
+X
+Y
+Z
+Y
+y
+X
+Y
+Z
+Z
+z
+X
+Y
+Z
+X
+Y
+Z
+=
++
++
+=
++
++
+=
++
++
++
++
+=
+形成任何特殊颜色需要
+R，G，B，叫三色值，分别
+用X，Y，Z，表示。
+一种颜色由三色值系数
+定义：
+
+=== PPT-9 p71 (images=2) ===
+• 颜色的另一种表示方法
+用CIE色度图
+• 该图以(红)，(绿)函数表
+示颜色组成。
+• 图中边界上的颜色为纯
+色（饱和），内部的表示
+混和色（欠包和）。等能
+量点→白，等能量点的饱
+和度为0。
+
+=== PPT-9 p72 (images=2) ===
+• 连接任意两点的直线所定义
+的不同颜色，均可由这两类颜
+色相加得到。
+• 从等能量点到边界上任一点
+的连线，可以定义特定谱色的
+所有色调。
+• 还可以扩展到三种颜色，图
+中任何三点连成一三角形，内
+部所有颜色均可用三个顶点色
+来混合形成。
+
+=== PPT-9 p73 (images=2) ===
+图中的三角形是
+RGB监视器产生的
+颜色范围，不规则
+区域是彩色打印机
+的彩色域。
+相关的介绍论文
+
+=== PPT-9 p74 (images=1) ===
+• 彩色模型即彩色空间或彩色系统。位于系统中的
+每种颜色都由单个点来表示。
+• RGB模型（最通用的，用于如摄像机等）。
+• CMY（青，深红，黄）
+• CMYK（青，深红，黄，黑，是针对彩色打印机）
+• HSI（色调，饱和度，亮度，更符合人对颜色的描
+述，也适合本书给出的灰度处理技术）
+彩色模型
+
+=== PPT-9 p75 (images=36) ===
+1.  RGB色彩模型
+•所有颜色归一化，值在[0，1]
+范围内
+•黑点位于原点，白点位于离原
+点最远的角上
+•不同的颜色处于在立方体上或
+其内部
+•RGB空间，用以表示每一像素的
+比特数叫做像素深度
+• 每幅R、G、B图像为8比特图像；
+一个RGB彩色图像为24比特图像，
+有16777216种颜色。
+R
+B
+G
+
+=== PPT-9 p76 (images=3) ===
+
+
+=== PPT-9 p77 (images=5) ===
+
+
+=== PPT-9 p78 (images=5) ===
+
+
+=== PPT-9 p79 (images=5) ===
+
+
+=== PPT-9 p80 (images=4) ===
+等量的青，深红，黄产生黑色。而实际中，组合产生的黑
+色不纯，为产生真正的黑色，加入第四种颜色——黑色。
+即CMYK模型（四色打印）
+1
+1
+(
+1
+	
+1
+C
+R
+M
+G
+Y
+B
+
+
+
+
+
+
+
+
+
+
+=
+−
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+归一化为）
+2.  CMY和CMYK模型
+
+=== PPT-9 p81 (images=1) ===
+观察彩色物体时，习惯用色调、饱和度和亮度
+来描述，HIS彩色模型恰好能满足这个要求。
+H：色调，
+S：饱和度，
+I：亮度
+H+S：表示了彩色信息。
+3.  HIS彩色模型
+
+=== PPT-9 p82 (images=2) ===
+图6.16是RGB及
+其二次色给出的图
+像，而（b）,（c）,
+（d）为其色调、饱
+和度和灰度图像。
+
+=== PPT-9 p83 (images=2) ===
+HSI模型独
+立控制色调、
+饱和度、强度
+来描述彩色
+改变的H、S、I合成的RGB图像
+
+=== PPT-9 p84 (images=2) ===
+在图6.12中，连接白、青、黑三点组成一平面，则该三角平
+面上的点有相的色调。理由是：三角形内任一点的颜色均为由
+顶点来得出，而黑白点不改变色调。旋转这个平面可以得到不
+同的色调，该平面与立方体的横截面决定的边界不是呈三角形
+就是六边形。这样我们可以用六边形来表示色调和饱和度。
+HSI可以从RGB信息中得来的。
+
+=== PPT-9 p85 (images=2) ===
+用六边形来表示色调和饱和度
+色调与饱和度
+原色和二次色
+• 原色（二次色）120度分隔
+• 二次色与原色相隔
+• 色调－彩色点向量
+与红轴的角度
+• 饱和度－到某一彩
+色点的向量长度
+• 强度－垂直轴
+
+=== PPT-9 p86 (images=3) ===
+HSI平面形状与色调、
+饱和度、强度无关
+
+=== PPT-9 p87 (images=1) ===
+从RGB到HIS的彩色转换
+
+
+
+
+1
+2
+2
+360
+1 (
+)
+(
+)
+2
+(
+)
+(
+)(
+)
+3
+1
+min( ,
+, )
+1 (
+)
+3
+[0,1]
+[0,1]
+B
+G
+H
+B
+G
+R
+G
+R
+B
+arccos
+R
+G
+R
+G R
+B
+S
+R G B
+R
+G
+B
+I
+R
+G
+B
+RGB
+HSI
+
+
+
+
+
+= 
+−
+
+
+
+
+−
++
+−
+
+
+=
+
+
+
+
+
+
+−
++
+−
+−
+
+
+
+
+= −
++
++
+=
++
++
+
+
+如果
+，则：
+
+=== PPT-9 p88 (images=8) ===
+在[0，1]内给出HSI→RGB
+分三个区域（相隔120°）
+RG
+0
+120
+B=I
+1-S	
+cos
+1
+cos(60
+)
+3
+(
+)
+H
+S
+H
+R
+I
+H
+G
+I
+R
+B
+
+
+
+
+=
++
+
+
+−
+
+
+=
+−
++
+扇形：（
+）
+（
+）
+o
+GB
+120
+240
+ H=H-120
+R=I
+1-S
+cos
+G
+1
+cos(60
+)
+B
+3
+(
+G)
+H
+S
+H
+I
+H
+I
+R
+
+
+
+
+=
++
+
+
+−
+
+
+=
+−
++
+扇形：（
+）
+首先
+然后：
+（
+）
+o
+BR
+240
+360
+ H=H-240
+G=I 1-S
+cos
+B
+1
+cos(60
+)
+R
+3
+(G
+B)
+H
+S
+H
+I
+H
+I
+
+
+
+
+=
++
+
+
+−
+
+
+=
+−
++
+扇形：（
+）
+首先
+然后：
+（
+）
+从HIS到RGB的转换
+
+=== PPT-9 p89 (images=15) ===
+下图是RGB立方体图像对应的HSI值。
+色调图像
+沿45度线的值是
+不连续的
+饱和度图像
+S越小越逼近
+RGB的白色
+强度图像
+各点像素值等于相应
+像素RGB的平均值
+
+=== PPT-9 p90 (images=6) ===
+给特定的灰度值赋以彩色。伪彩色处理的目的是为
+了人眼观察和解释图像中的目标。具体说是把灰度图像
+的各个不同灰度级按照线性或非线性的映射函数变换成
+不同的彩色，得到一幅彩色图像的技术。使原图像细节
+更易辨认，目标更容易识别。
+1.
+强度分层技术
+2.
+灰度级独立变换合成彩色
+伪彩色图像处理
+
+=== PPT-9 p91 (images=1) ===
+• 由于人眼对黑白灰度等级的分辨力有限，但可分辨数千
+种不同色度与不同亮度的彩色。
+• 伪彩色技术：黑白图像→彩色图像，可提高图像视觉效
+果，有利于对图像的分析。
+• 像素的映射：黑白→彩色，像素的空间位置不变。
+• 伪彩色处理虽然能将灰度转化为彩色，但这种彩色并不
+是真正表现图像的原始颜色，而仅仅是一种便于识别的伪
+彩色。
+
+=== PPT-9 p92 (images=1) ===
+如前所述，伪彩色是一种彩色映射。处理时将灰度图像或
+者单色图像的各个灰度级匹配到彩色空间中的一点，从而使单
+色图像映射成彩色图像。
+设f(x,y)为一幅灰度图像，R(x,y)，G(x,y)，B(x,y)为
+f(x,y)映射到RGB空间的三个颜色分量，则伪彩色处理可以表
+示为：
+R(x,y)=fR(f(x,y))                   (1)
+G(x,y)=fG(f(x,y))                   (2)
+B(x,y)=fB(f(x,y))                   (3)
+其中fR，fG，fB为某种映射函数。给定不同的映射函数就能将
+灰度图像转化为不同的伪彩色图像。
+
+=== PPT-9 p93 (images=2) ===
+参见图6.18，图像被
+看成三维函数，分层看
+作一个二维平面函数。
+1.  强度分层
+平面上的象素将编
+码一种彩色
+平面下的象素将编
+码伪另一种彩色
+
+=== PPT-9 p94 (images=2) ===
+一般地，强度分层技术可以总结如下：
+令[0，L-1]表示灰度级，使l0代表黑色（f(x,y)=0），lL-1代表白
+色（f(x,y)=L-1）。
+假定垂直于强度轴的P个平面定义为量级l1，l2，…，lM。并假定，
+0<M <L-1，M 个平面将灰度级分为M +1个间隔，V1，V2，…，VM+1。
+灰度级到彩色的赋值根据如下关系进行：
+f(x,y)=Ck
+f(x,y)∈Vk
+式中Ck是与强度间隔Vk第k级强度有关的颜色，Vk是由在l=k-1和l=k分割
+平面定义的。
+
+=== PPT-9 p95 (images=2) ===
+
+
+=== PPT-9 p96 (images=2) ===
+强度分层例一
+甲状腺单色图像
+甲状腺8色图像
+• 基于图像的物理特性细分为灰度级，强度分层起重要角色
+
+=== PPT-9 p97 (images=2) ===
+强度与月平均降雨
+相对应的图像
+降
+雨
+区
+低
+高
+降
+雨
+区
+降雨量
+
+=== PPT-9 p98 (images=2) ===
+另一种更加通用
+的灰度级到彩色的
+转换是对输入灰度
+级必行3个独立的处
+理，得到3个结果→
+红，绿，蓝通道。
+灰度级到彩色转换
+对任何输入象素的灰度级执行3个独立变换
+变换结果分别送入R、G、B通道
+彩色内容受变换函数特性调制
+
+=== PPT-9 p99 (images=3) ===
+例6.5是一突出装在行李内的爆
+炸物的伪彩色应用。
+
+=== PPT-9 p100 (images=2) ===
+多幅单色图像组合为一幅彩色组合图像
+
+=== PPT-9 p101 (images=3) ===
+多光谱彩色编码。
+• 不同传感器在不同的谱
+段产生独立的单色图像
+• 多谱图像彩色编码基于
+产生图像的传感器相应特
+性
+
+=== PPT-9 p102 (images=2) ===
+例6.6为多光谱彩色编
+码。
+活火山喷
+出的物质
+陈旧的硫
+沉积物–放
+大表面
+木星伪彩色图像
+
+=== PPT-9 p103 (images=2) ===
+全彩色图像处理基础
+( , )
+( , )
+( , )
+( , )
+( , )
+( , )
+( , )
+R
+R
+G
+G
+B
+B
+c
+R
+c x y
+R x y
+c
+c
+G
+c x y
+c
+x y
+G x y
+c
+B
+c x y
+B x y
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
+=
+=
+=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+全彩色至少有3个分量。原则上前边的灰度处理可移植
+到彩色，而对每一分量进行处理。
+全彩色图像处理分为
+（1）分别处理每一分量图像，
+将处理后的分量图像合成彩色图
+像
+（2）直接对彩色像素处理
+令c代表RG
+Ｂ彩色空间中
+的任意向量：
+
+=== PPT-9 p104 (images=3) ===
+图6.30是一幅彩色图
+像，不同彩色模型的各
+分量图。
+CMYK: 草莓－M、Y, C、K
+RGB: 草莓－R , G、B 
+HSI: 草莓－H 纯净, S 
+
+=== PPT-9 p105 (images=2) ===
+假设要改变图像亮度，
+HSI空间中，
+RGB空间的3个分量必须变换：
+图显示了
+的结果。
+3
+3
+1
+1
+2
+2
+,
+S
+kr
+S
+r S
+r
+=
+=
+=
+令
+而
+即为
+    
+1,2,3
+CMY
+(1
+)
+i
+i
+i
+i
+S
+kr
+i
+S
+kr
+k
+=
+=
+=
++
+−
+空间：
+0.7
+k =
+•
+任何变换都可在任意彩色模型中操作
+•
+实际上，某些操作对特定的模型比较实用
+•
+进行某个变换操作，首先判断是在原彩色空间上直接实
+施还是先转换到适合该操作的彩色空间后在实施。
+
+=== PPT-9 p106 (images=2) ===
+在图6.32彩色环上，与一种色调相对立的另一种色
+调称为补色。
+补色
+•增强嵌在彩色图像暗区的细节
+•尤其在区域在大小上占支配地位的细节
+
+=== PPT-9 p107 (images=2) ===
+例6.7给出了在
+RGB空间及HSI空间
+下补色的计算法。
+根据彩色环上的补
+色，原图像的红R被
+补色青Cyan替代，黑
+色被白色替代，以此
+类推。补色计算的每
+个RGB分量变换仅是
+对应的输入分量的函
+数。
+RGB补色
+HSI变换的RGB补色近似
+
+=== PPT-9 p108 (images=4) ===
+彩色分层
+可以采用突出特殊区域的颜色来把目标分离出来。可以采
+用类似于前边的灰度分层技术，这里叫彩色分层。
+1
+2
+,
+n
+a a
+a
+0.5
+|
+|
+      1
+2
+              
+i
+j
+j
+i
+W
+r
+a
+j
+n
+S
+r
+i
+n
+
+
+
+−
+
+
+
+
+
+
+
+
+
+
+其它
+=1,2
+2）如果用一圆球确定感兴趣的颜色
+2
+2
+0
+1
+0.5
+(
+)
+i
+n
+j
+j
+j
+i
+r
+a
+R
+S
+r
+n
+=
+
+
+−
+
+
+= 
+
+其它
+i=1,2
+如果RGB彩色空间则n =3 ，CMYK时n=4。
+1）把不感兴趣的区域的彩色映射为不突出的自然色。
+假设感兴趣的颜色在宽度为W，中心平均颜色点且有分量
+（
+）的（超）立方体之中，则
+
+=== PPT-9 p109 (images=2) ===
+分离草莓
+
+=== PPT-9 p110 (images=1) ===
+色调和彩色校正
+背景：在图像形成、传输、显示过程中，存在非线
+性，可能造成颜色的不平衡，如CRT显示，扫描仪。
+通过变换（彩色校正）来达到一定的平衡。
+*
+*
+*
+*
+116
+16
+*
+500
+*
+200
+3
+0.008856
+( )
+7.787
+16/116
+0.008856
+W
+W
+W
+W
+W
+L
+a
+R
+G
+b
+G
+B
+Y
+L
+h Y
+X
+Y
+a
+h
+h
+X
+Y
+Y
+Z
+b
+h
+h
+Y
+Z
+q
+q
+h q
+q
+q
+=
+−
+=
+−
+
+
+=
+
+−
+
+
+
+
+
+
+
+
+
+
+=
+−
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
+−
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+= 
++
+
+
+（亮度），
+，
+模型
+CIE L*a*b*彩色模型：
+
+=== PPT-9 p111 (images=1) ===
+模型转换公式中，
+是参考白色三刺激值（所谓
+三刺激值是形成某种颜色所需要的三原色的数量）。
+L*a*b* 彩色模型特点：
+• 比色的（感觉色相同，编码相同），感觉一致的（色差与
+感觉），独立于设备的。
+• 一种优秀的亮度和色彩分离器，在图像操作（色调和对比
+度编辑）和图像压缩方面很有用。
+颜色类的变换主要有：
+（1）灰度变换，
+（2）彩色平衡。
+,
+,
+w
+w
+w
+X
+Y
+Z
+
+=== PPT-9 p112 (images=3) ===
+（1）灰度变换
+•
+RGB（CMYK）：相同的变
+换函数映射3（4）彩色分量
+•
+HSI仅改变亮度分量
+•
+实验性地调整图像亮度和对
+比度以在合适的亮度上提供
+最大的细节，彩色本身并不
+改变。
+
+=== PPT-9 p113 (images=2) ===
+（2）彩色平衡
+具体调整，如RGB
+图像中有过多的深红
+色，则：
+a）移去红或蓝
+b）增加其补色—绿
+
+=== PPT-9 p114 (images=2) ===
+多于一个分量的直方图
+灰度级技术
+均匀地扩展彩色强度，
+保留彩色本身（色调）不
+变
+单独对彩色图像的
+某个分量进行直方图
+均衡将产生不正确的
+彩色，必须考虑多个
+分量和直方图的灰度
+级。
+HSI彩色空间的直方图均衡
+
+=== PPT-9 p115 (images=1) ===
+在RGB彩色空间中，令
+表示中心在
+的邻域
+的坐标集，在该邻域中，RGB分量的平均值：
+xy
+S
+( , )
+x y
+( , )
+( , )
+( , )
+1
+( , )
+1
+( , )
+( , )
+1
+( , )
+xy
+xy
+xy
+x y
+S
+x y
+S
+x y
+S
+R x y
+K
+C x y
+G x y
+K
+B x y
+K
+
+
+
+
+
+
+
+
+
+= 
+
+
+
+1. 彩色图像平滑
+用邻域平均值平滑可以在每个彩色平面的上进行，其
+结果与用RGB彩色向量执行平均是相同的。平滑滤波
+可以使图像模糊化，从而减少图像中的噪声。
+
+=== PPT-9 p116 (images=2) ===
+RGB彩色图像平滑例图
+邻域平均值平滑
+可以在每个彩色
+平面基础上进行
+R
+G
+B
+
+=== PPT-9 p117 (images=2) ===
+HSI彩色空间图像平滑图
+
+=== PPT-9 p118 (images=2) ===
+5*5 mask 彩色图像平滑例图
+RGB：两个不同颜色的像素平均是两种彩色的混合，而不是原色混合
+HSI：保留了原色调和饱和度，仅对强度平滑
+
+=== PPT-9 p119 (images=2) ===
+本节考虑用拉普拉斯的方
+法进行尖锐化，在RGB彩色系
+统中，向量C的拉氐变换：
+2
+2
+2
+2
+( , )
+[ ( , )]
+( , )
+( , )
+R x y
+c x y
+G x y
+B x y
+
+
+
+
+
+
+= 
+
+
+
+
+
+
+
+RGB：各分量的拉普拉斯并混合它们产生尖锐化全彩色结果而产生
+HSI：混合强度分量的拉普拉斯而原色调和饱和度分量不变
+RGB
+I-RGB
+彩色图像锐化
+
+=== PPT-9 p120 (images=2) ===
+
+
+=== PPT-9 p121 (images=1) ===
+Color Image Segmentation
+•
+图像分割是把图像分成各具特性的区域并提取出感兴趣目标的技术
+和过程。
+•
+把一幅图像分成不同区域的处理。
+彩色
+图像
+分割
+方法
+=
+单色图像分割方法：
+• 阈值法（人工确定阈值、
+迭代法、最大类间方差法、
+最大熵法、最小误差法）
+• 边缘检测（边缘检测和连
+接）
+• 区域分割（区域生长法、
+区域分裂合并法）
+• 混合方法
++
+彩色空间：
+RGB
+HSI
+HSV
+CMY
+CIE XYZ
+CIE L*a*b*
+YUV
+
+=== PPT-9 p122 (images=3) ===
+1.  HSI彩色空间分割
+饱和度做模板图像
+强度不使用
+利用不同色调图像，
+分离出感兴趣特征区域
+
+=== PPT-9 p123 (images=2) ===
+a
+b
+c
+d
+e
+f
+在HSI空间的图像分割。
+(a)原RGB图像，(b)色调分量H，(c)饱和度分量S，(d)强度分量I，
+(e)二值饱和度模板（黑=0），（f）红色花的分割结果
+
+=== PPT-9 p124 (images=1) ===
+HSI分割效果不是特别理想，而在RGB彩色可得更好的结果。
+设某目标区域在RGB图像中，“平均”彩色估计用向量a来表示，
+此时，用欧氏距离来进行判定。令z代表RGB空间的一点。
+欧氏距离
+为一半径为D0的实心球。
+如果他们之间的距离小于阈值D0，
+，则称a和z是相似的
+1
+2
+2
+2
+2
+( , )
+           
+(
+)
+(
+)
+(
+)
+R
+R
+G
+G
+B
+B
+D z a
+z
+a
+z
+a
+z
+a
+z
+a
+=
+−
+
+
+=
+−
++
+−
++
+−
+
+
+0
+( , )
+D z a
+D
+
+1
+1
+2
+(
+)
+(
+)
+(
+)
+T
+D z
+a
+z
+a
+c
+z
+a
+−
+
+
+−
+=
+−
+−
+
+
+把上式进行推广，得到距离测度：
+C是我们要分割的彩色的样本协方差矩阵。
+RGB向量空间分割
+
+=== PPT-9 p125 (images=1) ===
+• 对一幅RGB彩色图像，选择要分割的区域，计算该区域
+中的彩色点的平均向量a。
+• 盒子的中点在a，它的尺度沿每一个RGB轴以沿相应轴的
+数据标准差的1.25倍选择。
+• 例如，令R代表样点红分量的标准偏差，aR代表平均向量
+a的红分量：
+（aR-1.25R，aR+1.25R），
+• 这里在整个彩色图像中编码每一点的结果为：如果点位于
+盒子表面或内部为白色，否则为黑色。
+
+=== PPT-9 p126 (images=2) ===
+a
+b
+c
+d
+e
+RGB空间分割
+（a）RGB原图像，（b）R分量，（c）G分量，（d）B分量，
+（e）RGB向量空间彩色分割的结果
+
+=== PPT-9 p127 (images=2) ===
+在RGB空间的彩色分割。
+
+=== PPT-9 p128 (images=2) ===
+边缘检测是一种重要的分割工具。以梯度算子为例，直接想
+到的是对每一彩色分量利用梯度算子，然后相加合成一幅梯度图
+像。
+
+
+(
+1)/ 2,(
+1)/ 2
+M
+M
++
++
+图6.45给出了一
+个具体实例，在
+外梯度相同，但直观
+地看，（d）应比（h）
+强，产生了错误结果。
+因此，需要一个
+新的用于向量的梯度
+定义。
+彩色边缘检测
+
+=== PPT-9 p129 (images=1) ===
+令r，g，b是RGB彩色空间
+沿R，G，B轴的单位向量，
+可定义：
+R
+G
+B
+u
+r
+g
+b
+x
+x
+x
+R
+G
+B
+v
+r
+g
+b
+y
+y
+y
+
+
+
+=
++
++
+
+
+
+
+
+
+=
++
++
+
+
+
+分量gxx，gyy和gxy定义：
+2
+2
+2
+2
+2
+2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+T
+xx
+T
+yy
+T
+xy
+R
+G
+B
+g
+u u
+x
+x
+x
+R
+G
+B
+g
+v v
+y
+y
+y
+R R
+G G
+B B
+g
+u v
+x
+y
+x
+y
+x
+y
+
+
+
+=
+=
++
++
+
+
+
+
+
+
+=
+=
++
++
+
+
+
+
+
+
+
+
+
+=
+=
++
++
+
+
+
+
+
+
+那么，c(x,y) 最大变化率方向为
+以及其变化率的值
+2
+1 arctan[
+]
+2
+(
+)
+xy
+xx
+yy
+g
+g
+g
+=
+−
+12
+1
+( )
+[(
+)
+(
+)cos2
+2
+sin 2 ]
+2
+xx
+yy
+xx
+yy
+xy
+F
+g
+g
+g
+g
+g
+
+
+
+
+
+=
++
++
+−
++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
+
+
+
+
+
+
+
+
+
+
+=
+)
+,
+(
+)
+,
+(
+)
+,
+(
+)
+,
+(
+)
+,
+(
+)
+,
+(
+)
+,
+(
+y
+x
+B
+y
+x
+G
+y
+x
+R
+y
+x
+c
+y
+x
+c
+y
+x
+c
+y
+x
+c
+B
+G
+R
+
+=== PPT-9 p130 (images=5) ===
+向量
+梯度
+分量
+梯度
+差
+别
+向量梯度比分量梯度合成的图
+像反映细节要更完全
+R分量
+梯度
+G分量
+梯度
+B分量
+梯度

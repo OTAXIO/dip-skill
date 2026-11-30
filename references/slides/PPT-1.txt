@@ -1,0 +1,373 @@
+=== PPT-1 p1 (images=7) ===
+数字图像处理与模式分析
+王利生
+上海交通大学自动化与感知学院
+
+=== PPT-1 p2 (images=1) ===
+王利生：
+•
+Email：lswang@sjtu.edu.cn
+•
+办公室：电院群楼2-439
+•
+电话、微信：13681616789
+
+研究领域：AI + 医学图像分析+临床诊疗应用
+联系方式：
+•
+医学影像的智能分析与诊断
+•
+计算机辅助诊断、手术规划、治疗结果预后分析
+•
+AI及大数据分析在诊疗流程的集成应用
+自动化与感知学院，图像处理与模式识别研究所
+
+=== PPT-1 p3 (images=2) ===
+课程微信群
+
+=== PPT-1 p4 (images=1) ===
+总课时
+课堂教学
+课时
+课程设
+计课时
+考核方式
+数字图像处理与
+模式分析
+64
+32
+32
+开卷考试60% + 40%
+作业及课程设计
+课堂教学：
+老师讲课为主，少量互动讨论、甚至学生报告等
+课程设计：
+老师布置，实现不同图像处理与分析任务，学期末验收。
+课后作业：
+每单元结束后所涉及的主要图像处理算法的实现与应用
+编程实现：
+编程要求高，但语言不限，Matlab、Python、C++等都可；
+建议熟悉OpenCV、Matlab图像处理工具包等
+课后讨论：
+微信群、Canvas平台
+课堂讨论：
+课堂上专门留时间供讨论、交流
+论文报告：
+安排学生或小组读经典或现代图像处理论文，课堂PPT交流
+
+=== PPT-1 p5 (images=8) ===
+课程设计任务(1)
+一、复现下面论文中的算法：
+Threshold selection by clustering gray levels of boundary，Pattern Recognition 
+Letters 24 (2003) 1983–1999
+
+=== PPT-1 p6 (images=3) ===
+课程设计任务(2)
+二. 对眼底视网膜图像预处理，实现尺寸、位置、颜色归一化，用于以后病灶识别任务：
+(a)参考图像(b)原始图像(c)空域对齐后图像(d)颜色归一化后图像(e)图像中血管分布(f)移除血管后图像
+上：原始图像，下：预处理后结果图像
+1. 空域对齐：检测视盘中心和黄斑中心，将所有图像的视盘中心和黄斑中心对齐
+2. 颜色归一化：选定一个参考图像，使其它图像的颜色直方图与参考图像相近
+3. 血管检测与填充从图像中分割出血管，并挖去血管结构，用周围背景的颜色光滑填充
+1.  陈本智，基于背景重构的眼底视网膜图像的异常区域检测，博士论文，2018  --------重复实现博士论文2.4节内容
+2.  Diverse lesion detection from retinal images by subspace learning over normal samples, Neurocomputing, 297, 59-70, 2018
+3. Weakly-Supervised Lesion Detection from Fundus Images, IEEE Trans. Medical Imaging, 38(6), 1501-1512, 2019
+4. Abnormality detection in retinal image by individualized background learning, Pattern Recognition, 2020, 102: 107209
+
+=== PPT-1 p7 (images=1) ===
+1.
+概述
+2.
+图像处理的基本概念
+3.
+图像增强、滤波
+4.
+彩色图像处理
+5.
+图像表示与描述简介：傅里叶变换等
+6.
+经典的图像分割技术
+7.
+形态学图像处理
+8.
+纹理分析简介
+9.
+……
+课程主要内容
+经典图像处理基础知识部分：
+传感采样、美颜、去噪、照像曝光过度不足、色彩设置、分割感兴趣目标或区域等
+
+=== PPT-1 p8 (images=1) ===
+涉及内容
+提及少量的现代图像处理的内容：
+1. 图像内容的描述：局部检测与描述子
+2. 图像边缘检测技术的综述
+3. 图像的表示：基底的学习与图像生成模型
+4. 图像中的封闭轮廓线的分割方法
+5.机器学习及其在图像处理与分析中的应用
+6.智能医学影像诊断-----计算机辅助影像诊断
+7.视觉计算及其在图像分析中的应用
+8. 计算机可否学习医生的读片能力？如何学？
+……
+
+=== PPT-1 p9 (images=1) ===
+•
+掌握数字图像处理的基本概念、原理和方法
+•
+初步运用所学知识解决实际问题
+•
+为图像处理及相关领域的研究打下基础
+✓图像分析与理解
+✓计算机视觉
+✓基于内容的图像、视频检索
+✓人脸识别、指纹识别、掌纹识别、虹膜识别
+✓图像分类、图像和视频的语义概念检测、
+……
+课程的目的与要求
+
+=== PPT-1 p10 (images=1) ===
+数字图像处理(第三版)，Rafael C. Gonzalez, Richard E. Woods 著
+，阮秋琦、阮宇智等译，电子工业出版社。
+Digital Image Processing(Third Edition)，Rafael C. 
+Gonzalez, Richard E. Woods，Prentice Hall
+教材与参考书
+•
+M. Sonka, V. Hlavac, and R. Boyle, Image Processing, 
+Analysis, and Machine Vision, 2nd ed. Beijing, China: 
+People’s Posts and Communication Publishing House, 2002.
+•
+Kenneth R. Castleman著，朱志刚、林学訚、石定机等译，数字
+图像处理，电子工业出版社，2002年。
+参考书
+重点推荐：国外各影印版教材都可
+教材
+
+=== PPT-1 p11 (images=1) ===
+•
+国内杂志：
+中国图像图形学报、计算机辅助设计与图形学学报
+相关的国内外会议、杂志
+计算机学报、自动化学报、电子学报、软件学报……
+•
+国外期刊：
+IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI)
+IEEE Transactions on Image Processing (TIP)
+IEEE Transactions on Circuits and Systems for Video Technology (CSVT)
+International Journal of Computer Vision (IJCV)
+IEEE Transactions on Visualization & Computer Graphics (TVCG)
+Pattern Recognition (PR)
+IEEE Transactions on Medical Imaging
+Medical Image Analysis 
+Image and Vision Computing (IVC)
+Computer vision and Image Understanding (CVIU)
+……
+•
+国外主流会议：
+IEEE International Conference on Computer Vision (ICCV)
+IEEE International Conference on Computer Vision & Pattern Recognition (CVPR)
+ACM Multimedia Conference (MM)
+IEEE International Conference on Image Processing (ICIP)
+International Conference on Pattern Recognition (ICPR)   ……
+
+=== PPT-1 p12 (images=1) ===
+课程的重要性：AI发展趋势
+人的智能：感知场景，做出合适的决策及反应
+• 感知器官：眼睛、耳朵、鼻子、舌品尝、四肢等触摸等
+• 眼睛：绝大部分外界信息(>80%)的感知来自于人的眼睛：
+观看周围场景，进行理解并做出合适的决策及反应
+人工智能(AI)：机器像人一样可以感知场景，做出合适的决策及反应
+• AI感知外界：
+以模拟眼睛观看周围场景为主要感知方式-----采集数字图像
+•
+AI理解周围场景：
+围绕数字图像，图像分析与理解、计算机视觉、模式识别、机器学习
+• AI做出合适的决策及反应
+各应用领域；机器人、智能交通、智慧医疗、工业生产线检测与监测等
+
+=== PPT-1 p13 (images=2) ===
+数字图像处理
+图像分析与理解
+计算机视觉
+机器学习
+模式识别
+课程的重要性：相关研究基础
+
+=== PPT-1 p14 (images=11) ===
+数
+字
+图
+像
+处
+理
+的
+内
+容
+简
+介
+数字化采样问题？空域分辨率、灰阶、色彩范围？如
+何改进图象质量？曝光过度、不足？云雾遮挡？如何
+去噪？不同类噪声如何处理？如何让颜色更真实？不
+同颜色表示
+图象质量相关
+图象信息抽取
+怎样抽取轮廓线？
+怎样分割区域？区域生长
+边缘检测
+阈值分割
+分割区域的修理
+纹理区域
+彩色图象处理
+颜色理论与视觉
+复杂图象？
+课程涉及的问题
+
+=== PPT-1 p15 (images=2) ===
+
+
+=== PPT-1 p16 (images=2) ===
+图象美颜
+
+=== PPT-1 p17 (images=3) ===
+图像增强——直方图均衡化
+
+=== PPT-1 p18 (images=4) ===
+边缘检测
+理想情形
+实际效果
+
+=== PPT-1 p19 (images=4) ===
+
+
+=== PPT-1 p20 (images=2) ===
+纹理相似区域
+颜色一
+致区域
+
+=== PPT-1 p21 (images=2) ===
+
+
+=== PPT-1 p22 (images=1) ===
+数字图像处理课程的独特性
+经验为主，个性化处理，没有建立数学理论框架
+各个图像处理问题都不存在通用的解决方法
+不同场景图像，问题类似，但方法差异
+同一场景的同样问题，采集方式不同或干扰不同，处理方法差异
+几十年前存在的主要问题一直难以解决，在一步步推进
+噪声抑制、边缘检测、图像分割……
+问题解决涉及的技术很深：视觉计算、人工智能、类脑…..
+早期直观经验为主，但处理不了复杂图像
+
+=== PPT-1 p23 (images=1) ===
+滤波去噪：局部卷积模板
+稀疏编码，分离噪声
+偏微分方程，自适
+应各向异性扩散
+机器学习，从
+样本中学习
+数字图像处理算法的发展
+
+=== PPT-1 p24 (images=6) ===
+边缘检测
+梯度估计时
+抑制噪声
+偏微分方程，封
+闭轮廓线的演化
+模拟人的视
+觉机制
+机器学习，从
+样本中学习
+数字图像处理算法的发展
+
+=== PPT-1 p25 (images=1) ===
+数字图
+像处理
+的应用
+改善可视图象质量，
+供观察时用
+美颜
+曝光过度或不足
+云雾遮挡
+图象划痕修复、去噪
+……
+生物特征识别、身份识别
+网络上基于内容的图像检索
+基于内容的视频片断检索
+智能交通、车辆自动驾驶
+机器视觉、工业检测与监测
+印刷体、手写体字符识别
+智能医学影像诊断
+智能机器人
+人眼观看理解
+场景的智能化
+遥感图象解译
+……
+数字图像处理的应用
+
+=== PPT-1 p26 (images=5) ===
+图像增强——直方图均衡化
+数字照相机、摄像机、手机
+
+=== PPT-1 p27 (images=2) ===
+人脸检测与识别
+生物特征识别、身份识别------刷脸
+
+=== PPT-1 p28 (images=2) ===
+生物特征识别、身份识别------刷脸
+
+=== PPT-1 p29 (images=2) ===
+例3：网络上基于内容的图像检索
+
+=== PPT-1 p30 (images=2) ===
+例4：基于内容的视频片断检索
+
+=== PPT-1 p31 (images=7) ===
+机器视觉系统、工业检测与监测
+•
+Image Acquisition
+•
+Image Pre-processing
+•
+Feature Extraction
+•
+Detection/Segmentation
+•
+High-Level Processing
+•
+Decision Making
+▫Increases Speed of Production
+▫Automates Inspection of Products
+
+=== PPT-1 p32 (images=3) ===
+印刷体、手写体字符识别
+
+=== PPT-1 p33 (images=4) ===
+•
+Determine Relative Position of Objects
+智能交通、车辆自动驾驶
+
+=== PPT-1 p34 (images=5) ===
+
+
+=== PPT-1 p35 (images=5) ===
+智能影像诊断(1)
+
+=== PPT-1 p36 (images=5) ===
+智能影像诊断(2)
+
+=== PPT-1 p37 (images=2) ===
+智能影像诊断(3)
+问题：给定一幅医学图像，计算机是否可能及如何才能从中检测出各类的异常区域？
+计算机可否学习医生的“读片”能力
+
+=== PPT-1 p38 (images=2) ===
+智能影像诊断(3)
+计算机可否学习医生的“读片”能力
+
+=== PPT-1 p39 (images=7) ===
+Roofs
+Streets
+Grass
+Trees
+Paths
+Water
+Shadows
