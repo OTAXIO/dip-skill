@@ -67,8 +67,9 @@ dip-exam-teacher/
 ├── references/
 │   ├── exam-scope.md                 # 考试形式、题型占比与 PPT-1~11 权重
 │   ├── teacher-preferences.md        # 评分逻辑、卷面写法、各环节偏好与扣分红线
-│   ├── class-problems.md             # 21 类课上讲过的典型处理题与开放题答法（18–21 为 ★ 页补充）
+│   ├── class-problems.md             # 22 类课上讲过的典型处理题与开放题答法（18–21 为 ★ 页补充，22 为 11-30 课间答疑）
 │   ├── concepts.md                   # 概念题速查：平滑/分割/边缘/形态学/纹理/颜色/PCA/图像基础对比表
+│   ├── other-methods.md              # 其他常见解法：教材、经典文献、常用库的做法，按任务对应例题编号
 │   ├── slide-figures.md              # PPT-1~11 整页图片页人工配文与 ★ 重点标记
 │   ├── lecture-log.md                # 全部 40 节课堂字幕逐节要点（含 11-30 串讲）、修订记录与待核实项
 │   ├── lecture-map.md                # 按节次 / 按课件页段的双向对齐索引表
