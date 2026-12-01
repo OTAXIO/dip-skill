@@ -5,14 +5,15 @@ description: 数字图像处理（图像处理与分析，SJTU 2026 秋）开卷
 
 # 数字图像处理 · 老师答题偏好
 
-考试：2026-12-02 随堂，开卷，约 2 小时，题量大。约 60–70% 是“给一张图和一个任务，写处理思路”，助教按思路是否合理给分，没有标准答案。
+考试：2026-12-02（周三）10:00–12:00 随堂，开卷，提前五六分钟发卷，题量大。约 70–80 分是“给一张图和一个任务，写处理思路”，约 20 分评述题或问答题（多为给图后比较分析），约 5 分开放题。助教按思路是否合理给分，没有标准答案。分割是复习时说的着重点。
 
 考场上用户时间紧。回答要直接给能抄上卷面的答案，先写答案，解释放后面且要短。
 
 ## 答题流程
 
-1. 认图。用户贴了课件原图，或描述了图的内容，先在 [slide-figures.md](references/slide-figures.md) 里找是哪一页；纯文字页查 `references/slides/slide-index.md`，或 grep `references/slides/PPT-n.txt`。需要亲眼看页面时，用下面的渲染脚本，再 Read 生成的 PNG。找到课件页后，查 [lecture-map.md](references/lecture-map.md) 看是哪节课讲的，再去字幕的对应时间段看老师怎么讲。
-2. 找同类题。在 [class-problems.md](references/class-problems.md) 找老师讲过的同类题，沿用他的步骤和用词。
+0. 概念题（定义、对比、优缺点、公式）先查 [concepts.md](references/concepts.md)，找不到再 grep 课件文字和字幕。
+1. 认图。用户贴了课件原图，或描述了图的内容，先在 [slide-figures.md](references/slide-figures.md) 里找是哪一页，该行写了“见 class-problems 第 n 题”就直接跳到那题；纯文字页查 `references/slides/slide-index.md`，或 grep `references/slides/PPT-n.txt`。需要亲眼看页面时，用下面的渲染脚本，再 Read 生成的 PNG。要老师原话或出处时，再查 [lecture-map.md](references/lecture-map.md) 看是哪节课讲的，去字幕的对应时间段看老师怎么讲（同一页可能在讲别的知识点，例如 PPT-4 p26 米粒图那节课讲的是边缘算子）。
+2. 找同类题。在 [class-problems.md](references/class-problems.md) 找老师讲过的同类题，沿用他的步骤和用词；没有页码指针时，按任务关键词（硬币、米粒、细胞、血管、花……）grep 它的 `##` 标题。
 3. 定偏好。按 [teacher-preferences.md](references/teacher-preferences.md) 选方法：滤波器按噪声类型选，阈值要写对比依据，形态学结构元要和目标尺寸联系起来说。
 4. 按下面的模板写答案。
 5. 用户问“老师原话怎么说的”，或例题库里没有这个题，用 `scripts/search.py` 查字幕和课件，给出 `日期 节次 mm:ss` 出处。
@@ -33,7 +34,8 @@ description: 数字图像处理（图像处理与分析，SJTU 2026 秋）开卷
 写作要求：
 - 只写一种方案，写清楚。多种都可行时挑最稳的一种，最多一句提备选
 - 不给训练数据，主方案用传统方法，深度学习最多作为局限后的补充
-- 腐蚀后如果还要量面积、体积，必须膨胀回来（开运算）
+- 腐蚀后如果还要量面积、体积，必须膨胀回来（开运算）。目标原本相互接触时，整图膨胀会让它们重新连上：先标记腐蚀后的连通块，再逐块膨胀并与原二值图求交（推断，见例题第 1 题）
+- 腐蚀断粘连时，结构元比接触处宽、比最小目标小，否则小目标被腐蚀掉，个数变少
 - 不要用边缘检测去数相互接触的目标，老师认为这条路走不通
 - 椒盐噪声用中值滤波，写高斯去椒盐会被扣分
 
@@ -74,6 +76,7 @@ description: 数字图像处理（图像处理与分析，SJTU 2026 秋）开卷
 |---|---|
 | 课件 PDF（PPT-1 至 PPT-11，本地可选） | `D:\爱学习\课程\大三上\数字图像\资料\课件\`（作者本机路径，他人使用需替换为自己的课件 PDF 目录） |
 | 课堂字幕（38 节，09-14 至 11-25，本地可选） | `D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕\`（作者本机路径，他人使用需替换为自己的字幕目录） |
+| 概念题速查（平滑、分割、边缘、形态学、纹理、颜色、PCA、图像基础；已内置） | [references/concepts.md](references/concepts.md) |
 | 课件逐页文字（已内置） | `references/slides/PPT-n.txt`、`references/slides/slide-index.md` |
 | 课堂字幕逐节要点（已内置） | [references/lecture-log.md](references/lecture-log.md) |
 | 字幕—课件逐页对齐表（已内置） | [references/lecture-map.md](references/lecture-map.md) |

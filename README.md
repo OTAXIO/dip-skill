@@ -2,7 +2,7 @@
 
 上海交通大学 2026 秋《数字图像处理与模式分析》（王利生老师）随堂开卷考答题 Agent Skill。
 
-本 Skill 已内置蒸馏好的全部核心备考资料：38 节课堂字幕逐节要点、字幕—课件逐页对齐表、17 类课上例题与卷面答法、老师评分偏好与扣分红线，以及 PPT-1 至 PPT-11 逐页文字与整页图片人工配文。
+本 Skill 已内置蒸馏好的全部核心备考资料：40 节课堂字幕逐节要点（含 11-30 考前串讲）、字幕—课件逐页对齐表、21 类课上例题与卷面答法、概念题速查表、老师评分偏好与扣分红线，以及 PPT-1 至 PPT-11 逐页文字与整页图片人工配文。
 
 ## 开箱即用说明
 
@@ -29,7 +29,7 @@ Skill 内保留了作者本机的几个默认路径，如你需要运行脚本�
 
 | 用途 | 作者默认路径 | 所在位置 | 他人使用如何修改 |
 |---|---|---|---|
-| 原始课堂字幕目录（38 个 `.txt`） | `D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕` | `SKILL.md`、`scripts/search.py`、`references/lecture-log.md` | 设置环境变量 `DIP_SUBS_DIR`，或修改 `scripts/search.py` 中的 `SUBS`；若无字幕，运行 `search.py` 时加 `--src slides` 只搜内置课件文字 |
+| 原始课堂字幕目录（40 个 `.txt`） | `D:\爱学习\课程\大三上\数字图像\资料\其他文件\课堂字幕` | `SKILL.md`、`scripts/search.py`、`references/lecture-log.md` | 设置环境变量 `DIP_SUBS_DIR`，或修改 `scripts/search.py` 中的 `SUBS`；若无字幕，运行 `search.py` 时加 `--src slides` 只搜内置课件文字 |
 | 原始课件 PDF 目录（`PPT-1`–`PPT-11`） | `D:\爱学习\课程\大三上\数字图像\资料\课件` | `SKILL.md`、`scripts/render_page.py` | 设置环境变量 `DIP_SLIDES_DIR`，或修改 `scripts/render_page.py` 中的 `SRC` |
 | 含 PyMuPDF 的 Python 路径 | `D:\Basement\Miniconda3\python.exe` | `SKILL.md`、`scripts/render_page.py` | 替换为你本机已安装 `pymupdf`（`pip install pymupdf`）的 `python` 路径 |
 | 本地课程笔记（非必需） | `D:\爱学习\课程\大三上\数字图像\资料\笔记` | `SKILL.md` | 仅作作者参考链接，可忽略或替换为自己的笔记目录 |
@@ -67,9 +67,10 @@ dip-exam-teacher/
 ├── references/
 │   ├── exam-scope.md                 # 考试形式、题型占比与 PPT-1~11 权重
 │   ├── teacher-preferences.md        # 评分逻辑、卷面写法、各环节偏好与扣分红线
-│   ├── class-problems.md             # 17 类课上讲过的典型处理题与开放题答法
+│   ├── class-problems.md             # 21 类课上讲过的典型处理题与开放题答法（18–21 为 ★ 页补充）
+│   ├── concepts.md                   # 概念题速查：平滑/分割/边缘/形态学/纹理/颜色/PCA/图像基础对比表
 │   ├── slide-figures.md              # PPT-1~11 整页图片页人工配文与 ★ 重点标记
-│   ├── lecture-log.md                # 全部 38 节课堂字幕逐节要点、修订记录与待核实项
+│   ├── lecture-log.md                # 全部 40 节课堂字幕逐节要点（含 11-30 串讲）、修订记录与待核实项
 │   ├── lecture-map.md                # 按节次 / 按课件页段的双向对齐索引表
 │   └── slides/
 │       ├── slide-index.md            # PPT-1~11 逐页摘要索引
